@@ -31,6 +31,11 @@ def health():
     return {"status": "ok", "version": APP_VERSION}
 
 
+@app.get("/version")
+def version():
+    return {"version": APP_VERSION}
+
+
 @app.post("/predict")
 def predict(fleur: Fleur):
     x = [[fleur.sepal_length, fleur.sepal_width, fleur.petal_length, fleur.petal_width]]

@@ -18,6 +18,7 @@ uvicorn app.main:app --reload   # http://127.0.0.1:8000/docs
 | Méthode | Chemin     | Rôle                       |
 |---------|------------|----------------------------|
 | GET     | `/health`  | contrôle de santé          |
+| GET     | `/version` | version déployée           |
 | POST    | `/predict` | prédiction de l'espèce     |
 | GET     | `/metrics` | métriques Prometheus (ch. 6) |
 
